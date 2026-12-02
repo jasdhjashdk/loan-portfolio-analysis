@@ -1,0 +1,21 @@
+
+# Dữ liệu gốc và dữ liệu đã xử lý
+data/raw/
+data/cleaned/
+
+# Môi trường Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Tệp tạm của Jupyter Notebook
+.ipynb_checkpoints/
+
+# Thông tin cấu hình và bảo mật
+.env
+.env.*
+
+# Tệp hệ điều hành
+.DS_Store
+Thumbs.db
